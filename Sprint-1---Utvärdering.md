@@ -13,4 +13,3 @@ Vi startade denna sprint med att ställa iordning utvecklarmiljön hos alla och 
 
 ## Vad tar vi med oss till nästa sprint?
  - Bryta ner Epics till user-stories och task, samt definiera DoD för dessa.
-- 
