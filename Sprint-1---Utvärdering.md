@@ -8,7 +8,7 @@ Vi startade denna sprint med att ställa iordning utvecklarmiljön hos alla och 
 - Code-review via Github Pull-requests
 
 ## Vilka problem stötte vi på?
- - De user-stories vi har är mer Epics, så är svårt att veta när de är klara.
+ - De user-stories vi har är mer Epics, så är svårt att veta när de är klara (lätt att man svävar iväg).
  - En user-story var inte assignad till någon, vilket ledde till att den glömdes bort lite.
 
 ## Vad tar vi med oss till nästa sprint?
